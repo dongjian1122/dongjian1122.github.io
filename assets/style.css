@@ -1,0 +1,224 @@
+/* Lumicue 法律与支持页 · 共用样式
+   色板取自品牌规范：Ink #101518 / Paper #F7F8FB / Blue #2F6FFF / Coral #FF8257 */
+
+:root {
+  --ink: #101518;
+  --ink-2: #3a4248;
+  --ink-3: #6b757c;
+  --paper: #f7f8fb;
+  --card: #ffffff;
+  --line: #e3e7ee;
+  --blue: #2f6fff;
+  --coral: #ff8257;
+  --radius: 14px;
+  --maxw: 780px;
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink-2);
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", "Hiragino Sans", "Apple SD Gothic Neo", sans-serif;
+  font-size: 16px;
+  line-height: 1.75;
+  -webkit-font-smoothing: antialiased;
+}
+
+a { color: var(--blue); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+/* 顶部导航 */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(247, 248, 251, 0.88);
+  backdrop-filter: saturate(180%) blur(12px);
+  border-bottom: 1px solid var(--line);
+}
+
+.site-header .inner {
+  max-width: var(--maxw);
+  margin: 0 auto;
+  padding: 14px 22px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.brand {
+  font-family: "Avenir Next", "PingFang SC", "Helvetica Neue", sans-serif;
+  font-weight: 700;
+  font-size: 17px;
+  letter-spacing: 0.2px;
+  color: var(--ink);
+  margin-right: auto;
+}
+
+.brand span { color: var(--coral); }
+
+.nav-link {
+  font-size: 14px;
+  color: var(--ink-3);
+  padding: 6px 10px;
+  border-radius: 8px;
+}
+
+.nav-link:hover { background: #eef1f6; text-decoration: none; color: var(--ink); }
+.nav-link.current { color: var(--ink); font-weight: 600; background: #eef1f6; }
+
+/* 主体 */
+main {
+  max-width: var(--maxw);
+  margin: 0 auto;
+  padding: 40px 22px 72px;
+}
+
+.page-kicker {
+  font-size: 13px;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+  color: var(--ink-3);
+  margin: 0 0 10px;
+}
+
+h1 {
+  font-family: "Avenir Next", "PingFang SC", "Helvetica Neue", sans-serif;
+  font-size: 32px;
+  line-height: 1.3;
+  color: var(--ink);
+  margin: 0 0 8px;
+  letter-spacing: -0.3px;
+}
+
+.meta {
+  font-size: 13px;
+  color: var(--ink-3);
+  margin: 0 0 36px;
+}
+
+h2 {
+  font-family: "Avenir Next", "PingFang SC", "Helvetica Neue", sans-serif;
+  font-size: 19px;
+  line-height: 1.5;
+  color: var(--ink);
+  margin: 40px 0 10px;
+  padding-top: 22px;
+  border-top: 1px solid var(--line);
+}
+
+h2:first-of-type { border-top: 0; padding-top: 0; margin-top: 8px; }
+
+h3 {
+  font-size: 16px;
+  color: var(--ink);
+  margin: 22px 0 6px;
+}
+
+p { margin: 0 0 14px; }
+
+ul, ol { margin: 0 0 16px; padding-left: 22px; }
+li { margin: 0 0 8px; }
+
+strong { color: var(--ink); font-weight: 600; }
+
+code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 13px;
+  background: #eef1f6;
+  padding: 1px 6px;
+  border-radius: 5px;
+  color: var(--ink);
+}
+
+.note {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--blue);
+  border-radius: 10px;
+  padding: 14px 18px;
+  margin: 0 0 22px;
+  font-size: 15px;
+}
+
+.note.warn { border-left-color: var(--coral); }
+
+/* 首页卡片 */
+.cards { display: grid; gap: 14px; margin: 28px 0 0; }
+
+.card {
+  display: block;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 20px 22px;
+  transition: border-color .15s ease, transform .15s ease;
+}
+
+.card:hover {
+  text-decoration: none;
+  border-color: #c9d2e2;
+  transform: translateY(-1px);
+}
+
+.card h3 { margin: 0 0 4px; font-size: 16px; color: var(--ink); }
+.card p { margin: 0; font-size: 14px; color: var(--ink-3); }
+
+/* FAQ */
+.faq { margin-top: 8px; }
+
+.faq details {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 16px 20px;
+  margin: 0 0 10px;
+}
+
+.faq summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--ink);
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; color: var(--ink-3); font-weight: 400; }
+.faq details[open] summary::after { content: "–"; }
+.faq details > p:last-child { margin-bottom: 0; }
+
+/* 表格 */
+table { width: 100%; border-collapse: collapse; margin: 0 0 18px; font-size: 15px; }
+th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { color: var(--ink); font-weight: 600; background: #eef1f6; }
+
+/* 页脚 */
+.site-footer {
+  border-top: 1px solid var(--line);
+  padding: 26px 22px 40px;
+  font-size: 13px;
+  color: var(--ink-3);
+  text-align: center;
+}
+
+.site-footer a { color: var(--ink-3); text-decoration: underline; }
+.site-footer .dots { margin: 0 6px; }
+
+/* 语言切换 */
+.lang { font-size: 13px; }
+
+@media (max-width: 520px) {
+  body { font-size: 15.5px; }
+  h1 { font-size: 26px; }
+  main { padding: 28px 18px 56px; }
+  .site-header .inner { padding: 12px 18px; }
+  .nav-link { padding: 5px 8px; }
+}
