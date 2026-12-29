@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="apple-itunes-app" content="app-id=6749164085">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free Script Timer & Speech Length Calculator | LumiCue</title>
+<meta name="description" content="Estimate speech length for video scripts in English, Chinese or both. Set your speaking pace and check against a target duration. Free, in your browser.">
+<link rel="canonical" href="https://dongjian1122.github.io/script-timer-en.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://dongjian1122.github.io/script-timer.html">
+<link rel="alternate" hreflang="en" href="https://dongjian1122.github.io/script-timer-en.html">
+<link rel="alternate" hreflang="x-default" href="https://dongjian1122.github.io/script-timer-en.html">
+<meta property="og:title" content="Free Script Timer & Speech Length Calculator | LumiCue">
+<meta property="og:description" content="Estimate speech length for video scripts in English, Chinese or both. Set your speaking pace and check against a target duration. Free, in your browser.">
+<meta property="og:url" content="https://dongjian1122.github.io/script-timer-en.html">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://dongjian1122.github.io/assets/lumicue.webp">
+<link rel="icon" href="assets/lumicue.webp">
+<link rel="stylesheet" href="assets/lumi.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Script timer","url":"https://dongjian1122.github.io/script-timer-en.html","description":"Estimate speech length for video scripts in English, Chinese or both. Set your speaking pace and check against a target duration. Free, in your browser.","applicationCategory":"UtilitiesApplication","operatingSystem":"Any"}</script>
+<script defer src="assets/timer.js"></script>
+</head>
+<body>
+<header><a class="brand" href="index-en.html"><img width="38" height="38" src="assets/lumicue.webp" alt="">LumiCue</a>
+<nav><a href="index-en.html">LumiCue app</a><a class="support" href="support-en.html">Support</a><a class="lang" hreflang="zh-Hans" href="script-timer.html">中文</a></nav></header>
+<main><section class="calc"><div class="eyebrow"><i></i>FREE ONLINE TOOL</div><h1>Script timer</h1><p>Paste your script to estimate speaking time. The text stays in your browser and is never uploaded.</p>
+<noscript>Enable JavaScript to use the calculator.</noscript>
+<div class="workspace"><div class="editor"><div class="line"><label for="script">Your script</label><button id="demo">Try an example</button><button id="clear" hidden>Clear</button></div>
+<textarea id="script" spellcheck="false" autocomplete="off" placeholder="Type or paste your script here…"></textarea><small id="count"></small></div>
+<div class="results"><div aria-live="polite"><div class="line">Estimated time · min:sec</div><output id="duration">00:00</output><div id="difference"></div></div>
+<div class="line"><label for="target">Target length</label><select id="target"><option value="15">15 sec</option><option value="30">30 sec</option><option value="60" selected>1 min</option><option value="90">90 sec</option><option value="120">2 min</option><option value="180">3 min</option><option value="300">5 min</option><option value="600">10 min</option></select></div>
+<div class="line"><label for="wpm">English</label><span><output id="wordRate"></output> wpm</span></div><input type="range" id="wpm" min="60" max="300" value="150" step="5"><div class="line"><label for="cpm">Chinese</label><span><output id="charRate"></output> chars/min</span></div><input type="range" id="cpm" min="100" max="500" value="240" step="5"></div></div>
+<p class="note">The timer adds word time and CJK character time, then rounds up to a whole second. Each group of digits counts as one word. Punctuation, pauses and stage directions may affect your actual time.</p></section>
+<section class="strip"><div><strong>Ready for a practice take?</strong><p><a href="index-en.html">Explore the LumiCue iPhone teleprompter →</a></p></div><div><a class="cta" href="https://apps.apple.com/us/app/lumicue-video-teleprompter/id6749164085?uo=4">Download on the App Store <span aria-hidden="true">↗</span></a><a class="fallback" href="https://apps.apple.com/cn/app/id6749164085?l=en">China mainland App Store ↗</a></div></section>
+<section class="faq"><h2>How to estimate speech length</h2><details><summary>How many words fit in a one-minute video?</summary><p>At 150 words per minute, allow about 75 words for 30 seconds, 150 for one minute and 450 for three minutes. Leave room for pauses and demonstrations.</p></details>
+<details><summary>How do I find my speaking pace?</summary><p>Read aloud naturally for 30 seconds. Double the number of words you spoke to get words per minute and adjust the slider.</p></details></section></main>
+<footer><span>© 2026 LumiCue</span><a href="privacy-en.html">Privacy</a><a href="terms-en.html">Terms</a><a href="support-en.html">Support</a><a href="mailto:toyboxldp@qq.com">Contact</a></footer>
+</body></html>
